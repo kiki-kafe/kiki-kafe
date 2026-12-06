@@ -87,7 +87,7 @@
 
 
 <style id="kiki-hero">
-@media(max-width:760px){#hero-video{display:none}}
+#top h1{text-align:center;width:100%}#top h1 img{margin-left:auto;margin-right:auto}#top h1 span{text-wrap:balance}
 .hero-ctas{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:14px;margin-top:14px}
 .hero-ghost{display:inline-flex;align-items:center;justify-content:center;min-width:200px;min-height:62px;padding:0 40px;border:1px solid rgba(255,255,255,.4);border-radius:1px;background:rgba(0,0,0,.25);color:#fff;text-decoration:none;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;transition:border-color .25s,background .25s}
 .hero-ghost:hover{border-color:#fff;background:rgba(0,0,0,.5)}
@@ -147,7 +147,7 @@ footer.kf a:focus-visible,footer.kf button:focus-visible,footer.kf summary:focus
 
 <!-- ===== HOURS BANNER ===== -->
 <div id="hours-banner">
-  <p><b>Thanksgiving, Thu Nov 26: 9am – 5pm.</b>&nbsp; Mon – Thu &nbsp;<span class="banner-hours">9am – 8pm</span>&nbsp;&nbsp;·&nbsp;&nbsp;Fri – Sun &nbsp;<span class="banner-hours">9am – 9pm</span><span class="banner-loc">&nbsp;&nbsp;·&nbsp;&nbsp;The Mall at Partridge Creek, Clinton Township</span></p>
+  <p>Mon – Thu &nbsp;<span class="banner-hours">9am – 8pm</span>&nbsp;&nbsp;·&nbsp;&nbsp;Fri – Sun &nbsp;<span class="banner-hours">9am – 9pm</span><span class="banner-loc">&nbsp;&nbsp;·&nbsp;&nbsp;The Mall at Partridge Creek, Clinton Township</span></p>
 </div>
 
 <!-- ===== NAV ===== -->
@@ -857,7 +857,7 @@ footer.kf a:focus-visible,footer.kf button:focus-visible,footer.kf summary:focus
 
 <script>
 window.addEventListener('load',function(){var v=document.getElementById('hero-video');if(!v)return;
-if(matchMedia('(prefers-reduced-motion: reduce)').matches||!matchMedia('(min-width: 761px)').matches)return;
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData))return;
 setTimeout(function(){v.preload='auto';v.autoplay=true;var p=v.play();if(p&&p.catch)p.catch(function(){});},200);});
 </script>
 </body>
